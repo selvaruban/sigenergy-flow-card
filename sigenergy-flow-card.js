@@ -265,7 +265,7 @@ const READINGS = {
     pv: [927, 16, 'top'],
     home: [740, 16, 'top'],
     lower: { left: 714, columns: [714, 1042], bottom: 588, start: 512 },
-    chargers: [1175, 1095],
+    chargers: [1095, 1095],
 };
 
 // Series colours are CSS variables so the day and night styles can each define their own.
